@@ -27,13 +27,16 @@ export const VehiclesScreen = () => {
   };
 
   return (
-    <SafeAreaView className="flex-1 bg-[#F4F7F9] px-6 py-6 lg:px-8">
+    <SafeAreaView className="flex-1 bg-[#F4F7F9] gatoorion_@gmail.com">
       <View pointerEvents="none" className="absolute inset-0 overflow-hidden">
         <View className="absolute -right-[90px] -top-[155px] h-[310px] w-[310px] rounded-full bg-[#CBE8E4]" />
         <View className="absolute -bottom-[75px] -left-[75px] h-[190px] w-[190px] rounded-full bg-[#D8EFEC]" />
       </View>
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} className="flex-1">
         <ScrollView contentContainerStyle={{ padding: 24, paddingBottom: 40 }}>
+          <Text className="text-xs font-bold tracking-[1.5px] text-[#17807E]">AUTOCARE</Text>
+          <Text className="mt-1 text-[30px] font-extrabold text-[#102A2A]">Mis vehículos</Text>
+          <Text className="mb-6 mt-1 text-sm text-[#6C7A7A]">Administra la información de tu garaje.</Text>
           <Pressable
             accessibilityRole="button"
             onPress={() => navigation.canGoBack() ? navigation.goBack() : navigation.navigate('Dashboard')}
@@ -41,9 +44,6 @@ export const VehiclesScreen = () => {
           >
             <Text className="text-sm font-bold text-[#17807E]">Volver</Text>
           </Pressable>
-          <Text className="text-xs font-bold tracking-[1.5px] text-[#17807E]">AUTOCARE</Text>
-          <Text className="mt-1 text-[30px] font-extrabold text-[#102A2A]">Mis vehículos</Text>
-          <Text className="mb-6 mt-1 text-sm text-[#6C7A7A]">Administra la información de tu garaje.</Text>
 
           {loading && <ActivityIndicator size="large" color="#17807E" />}
           {!loading && Boolean(error) && (
