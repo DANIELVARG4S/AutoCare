@@ -15,13 +15,15 @@ export const RegisterScreen = () => {
     <SafeAreaView className="flex-1 bg-[#F4F7F9]">
       <View className="flex-1 px-6 pt-5">
         <View className="mb-7 flex-row items-center justify-between">
+          <Text className="text-sm font-bold tracking-[2px] text-[#17807E]">AUTOCARE</Text>
+        </View>
+        <View className="mb-7 flex-row items-center justify-between">
           <TouchableOpacity
             onPress={() => navigation.goBack()}
             className="rounded-full bg-white px-4 py-2 shadow-md active:opacity-70"
           >
             <Text className="text-sm font-bold text-[#17807E]">Volver</Text>
           </TouchableOpacity>
-          <Text className="text-sm font-bold tracking-[2px] text-[#17807E]">AUTOCARE</Text>
         </View>
         <View className="mb-5">
           <Text className="text-3xl font-extrabold text-[#102A2A]">Crea tu cuenta</Text>
