@@ -93,8 +93,8 @@ export const RegisterScreen = () => {
             <Text className="text-sm text-gray-500">¿Ya tienes una cuenta? </Text>
             <TouchableOpacity onPress={() => navigation.navigate('Login')}>
               <Text className="text-sm font-bold text-[#17807E]">Inicia sesión</Text>
-              </TouchableOpacity>
-        </View>
+            </TouchableOpacity>
+          </View>
       </View>
     </SafeAreaView>
   );
